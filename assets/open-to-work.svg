@@ -41,7 +41,7 @@
   <g font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="16" fill="#5a5a62">
     <text x="640" y="268">LLM + OCR pipelines with human review</text>
     <text x="640" y="294">Docker + Jenkins CI/CD, AWS AppConfig flags</text>
-    <text x="640" y="320">CNN deepfake detector at 92% accuracy</text>
+    <text x="640" y="320">CLIP deepfake detector: 0.96 AUC on held-out DFDC</text>
   </g>
   <g stroke="#d4a017" stroke-width="1.6" stroke-linecap="round">
     <path d="M623 260 l6 6 M629 260 l-6 6"/>
