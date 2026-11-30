@@ -103,7 +103,7 @@ Responsive single-page portfolio (React 19, Vite, Tailwind) on Cloudflare Worker
 </tr>
 </table>
 
-<sub>Earlier: **TRUST**, a deepfake detection system (PyTorch, OpenCV, CNN) that reached **92% accuracy**, Dec 2024 – Feb 2025.</sub>
+<sub>Earlier: **TRUST**, my final-year B.E. project at Vemana Institute of Technology, a deepfake detection system (PyTorch, OpenCV, CNN) that reached **92% accuracy**, Dec 2024 – Feb 2025.</sub>
 
 ---
 
