@@ -11,6 +11,19 @@
 
 </div>
 
+<br/>
+
+<table align="center">
+<tr>
+<td align="center" width="25%"><b>🎯 Role</b><br/>Software / AI Engineer</td>
+<td align="center" width="25%"><b>📍 Location</b><br/>Bangalore, India</td>
+<td align="center" width="25%"><b>🟢 Status</b><br/>Open to work</td>
+<td align="center" width="25%"><b>🧰 Stack</b><br/>Java · Python · React · Node.js</td>
+</tr>
+</table>
+
+<br/>
+
 <p align="center">
 <i>Software engineer building AI-powered products: LLM automation pipelines, OCR, and full-stack web apps.</i>
 </p>
@@ -18,26 +31,105 @@
 ## 🚀 Featured Projects
 
 <table>
-<tr><th align="left">Project</th><th align="left">What it does</th><th align="left">Stack</th><th></th></tr>
-<tr><td>🤖 <b>AI News → LinkedIn</b></td><td>LLM drafts daily posts from 12 AI blogs; a human approves via signed links before it publishes.</td><td><img src="https://go-skill-icons.vercel.app/api/icons?i=python&theme=dark" width="22" height="22" alt="Python" title="Python"/> <img src="https://go-skill-icons.vercel.app/api/icons?i=gemini&theme=dark" width="22" height="22" alt="Gemini" title="Gemini"/> <img src="https://go-skill-icons.vercel.app/api/icons?i=googleappsscript&theme=dark" width="22" height="22" alt="Apps Script" title="Apps Script"/> <img src="https://go-skill-icons.vercel.app/api/icons?i=linkedin&theme=dark" width="22" height="22" alt="LinkedIn API" title="LinkedIn API"/> <img src="https://go-skill-icons.vercel.app/api/icons?i=githubactions&theme=dark" width="22" height="22" alt="GitHub Actions" title="GitHub Actions"/> <img src="https://raw.githubusercontent.com/kiran-kumars953/kiran-kumars953/main/assets/icon-human-in-the-loop.svg" width="22" height="22" alt="Human in the loop" title="Human in the loop"/></td><td><a href="https://github.com/kiran-kumars953/linkedin-ai-autopost-showcase">Repo</a></td></tr>
-<tr><td>🌐 <b>Personal Portfolio</b></td><td>Single-page portfolio on Cloudflare Workers with a tested serverless contact API.</td><td><img src="https://go-skill-icons.vercel.app/api/icons?i=react&theme=dark" width="22" height="22" alt="React" title="React"/> <img src="https://go-skill-icons.vercel.app/api/icons?i=vite&theme=dark" width="22" height="22" alt="Vite" title="Vite"/> <img src="https://go-skill-icons.vercel.app/api/icons?i=tailwind&theme=dark" width="22" height="22" alt="Tailwind" title="Tailwind"/> <img src="https://go-skill-icons.vercel.app/api/icons?i=workers&theme=dark" width="22" height="22" alt="Cloudflare Workers" title="Cloudflare Workers"/></td><td><a href="https://me.nmstudios.ai">Live</a> · <a href="https://github.com/kiran-kumars953/personal-portfolio-showcase">Repo</a></td></tr>
-<tr><td>🛡️ <b>CLAIMops</b></td><td>OCR + LLM claim extraction → human review → 10-rule policy engine → carrier portal.</td><td><img src="https://go-skill-icons.vercel.app/api/icons?i=react&theme=dark" width="22" height="22" alt="React" title="React"/> <img src="https://go-skill-icons.vercel.app/api/icons?i=ts&theme=dark" width="22" height="22" alt="TypeScript" title="TypeScript"/> <img src="https://go-skill-icons.vercel.app/api/icons?i=spring&theme=dark" width="22" height="22" alt="Spring Boot" title="Spring Boot"/> <img src="https://go-skill-icons.vercel.app/api/icons?i=fastapi&theme=dark" width="22" height="22" alt="FastAPI" title="FastAPI"/> <img src="https://raw.githubusercontent.com/kiran-kumars953/kiran-kumars953/main/assets/ocr.svg" width="22" height="22" alt="Tesseract" title="Tesseract"/> <img src="https://go-skill-icons.vercel.app/api/icons?i=docker&theme=dark" width="22" height="22" alt="Docker" title="Docker"/></td><td><a href="https://github.com/kiran-kumars953/claimops-showcase">Repo</a></td></tr>
-<tr><td>✍️ <b>Handwritten Form Extractor</b></td><td>Handwritten form image → structured JSON/CSV with Tesseract OCR + GPT-4o-mini.</td><td><img src="https://go-skill-icons.vercel.app/api/icons?i=java&theme=dark" width="22" height="22" alt="Java" title="Java"/> <img src="https://go-skill-icons.vercel.app/api/icons?i=spring&theme=dark" width="22" height="22" alt="Spring Boot" title="Spring Boot"/> <img src="https://go-skill-icons.vercel.app/api/icons?i=react&theme=dark" width="22" height="22" alt="React" title="React"/> <img src="https://raw.githubusercontent.com/kiran-kumars953/kiran-kumars953/main/assets/ocr.svg" width="22" height="22" alt="Tesseract" title="Tesseract"/> <img src="https://go-skill-icons.vercel.app/api/icons?i=chatgpt&theme=dark" width="22" height="22" alt="OpenAI" title="OpenAI"/></td><td><a href="https://github.com/kiran-kumars953/ai-handwritten-form-extractor">Repo</a></td></tr>
+<tr>
+<td width="100%" valign="top">
+
+### 🛡️ 1 · CLAIMops: AI claims processing
+**OCR + LLM extraction → human review → 10-rule policy engine → carrier portal.**
+
+Reads a claim form and hospital bill, pre-fills the claim with a confidence score, flags mismatches across documents, and routes only the doubtful cases to a person. Three services (Spring Boot API, React/TypeScript portal, FastAPI extraction) run with one `docker compose up`.
+
+<sub>🏢 Built at **Aseuro Technologies**. I'm carrying the improvements forward in this public showcase (typed frontend, tests, CI).</sub>
+
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![React](https://img.shields.io/badge/React_TS-61DAFB?style=flat-square&logo=react&logoColor=black)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![LLM](https://img.shields.io/badge/LLM-a78bfa?style=flat-square)
+[![CI](https://github.com/kiran-kumars953/claimops-showcase/actions/workflows/ci.yml/badge.svg)](https://github.com/kiran-kumars953/claimops-showcase/actions/workflows/ci.yml)
+
+[**View repository →**](https://github.com/kiran-kumars953/claimops-showcase)
+
+</td>
+</tr>
+<tr>
+<td width="100%" valign="top">
+
+### ✍️ 2 · AI Handwritten Form Extractor
+**Scanned handwritten forms → structured, editable data.**
+
+Image preprocessing (thresholding, denoising, contrast enhancement) feeds OCR, and the fields come out as clean digital data instead of manual re-typing.
+
+<sub>🏢 Base model built at **Aseuro Technologies**. I'm extending it on my own · showcase repository coming soon.</sub>
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+![Tesseract](https://img.shields.io/badge/Tesseract-OCR-15192e?style=flat-square)
+
+</td>
+</tr>
+<tr>
+<td width="100%" valign="top">
+
+### 🤖 3 · AI News → LinkedIn
+**LLM publishing pipeline with human approval.**
+
+Finds AI news, drafts a post with the Gemini API, scores the draft, and publishes to LinkedIn **only after I approve it**. Runs on a schedule in GitHub Actions at zero hosting cost, and posts on [my LinkedIn](https://www.linkedin.com/in/kiran-kumar-s953/) several times a week.
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini_API-a78bfa?style=flat-square)
+![Human-in-the-loop](https://img.shields.io/badge/Human--in--the--loop-4ade80?style=flat-square&labelColor=15192e)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+
+<sub>Repository private for now · details on request</sub>
+
+</td>
+</tr>
+<tr>
+<td width="100%" valign="top">
+
+### 🌐 4 · Personal Portfolio
+**Live at [me.nmstudios.ai](https://me.nmstudios.ai).**
+
+Responsive single-page portfolio (React 19, Vite, Tailwind) on Cloudflare Workers, with a tested serverless contact API.
+
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare_Workers-F38020?style=flat-square&logo=cloudflare&logoColor=white)
+[![CI](https://github.com/kiran-kumars953/personal-portfolio-showcase/actions/workflows/ci.yml/badge.svg)](https://github.com/kiran-kumars953/personal-portfolio-showcase/actions/workflows/ci.yml)
+
+[**Live site →**](https://me.nmstudios.ai) · [**Source →**](https://github.com/kiran-kumars953/personal-portfolio-showcase)
+
+</td>
+</tr>
 </table>
 
-<sub>Every showcase repo ships with CI on each push, automated tests, architecture docs, and secrets kept out of code.</sub>
+<sub>Earlier: **TRUST**, a deepfake detection system (PyTorch, OpenCV, CNN) that reached **92% accuracy**, Dec 2024 – Feb 2025.</sub>
 
 ---
 
-## 🛠️ Tech stack
+## 🧭 How I work
 
-<table align="center">
-<tr><td><b>Languages</b></td><td><table><tr><td align="center" width="64"><img src="https://go-skill-icons.vercel.app/api/icons?i=py&theme=dark" width="32" height="32" alt="Python"/><br/><sub>Python</sub></td><td align="center" width="64"><img src="https://go-skill-icons.vercel.app/api/icons?i=js&theme=dark" width="32" height="32" alt="JavaScript"/><br/><sub>JavaScript</sub></td><td align="center" width="64"><img src="https://go-skill-icons.vercel.app/api/icons?i=ts&theme=dark" width="32" height="32" alt="TypeScript"/><br/><sub>TypeScript</sub></td><td align="center" width="64"><img src="https://go-skill-icons.vercel.app/api/icons?i=java&theme=dark" width="32" height="32" alt="Java"/><br/><sub>Java</sub></td></tr></table></td></tr>
-<tr><td><b>Web</b></td><td><table><tr><td align="center" width="64"><img src="https://go-skill-icons.vercel.app/api/icons?i=react&theme=dark" width="32" height="32" alt="React"/><br/><sub>React</sub></td><td align="center" width="64"><img src="https://go-skill-icons.vercel.app/api/icons?i=vite&theme=dark" width="32" height="32" alt="Vite"/><br/><sub>Vite</sub></td><td align="center" width="64"><img src="https://go-skill-icons.vercel.app/api/icons?i=tailwind&theme=dark" width="32" height="32" alt="Tailwind"/><br/><sub>Tailwind</sub></td><td align="center" width="64"><img src="https://go-skill-icons.vercel.app/api/icons?i=nodejs&theme=dark" width="32" height="32" alt="Node.js"/><br/><sub>Node.js</sub></td><td align="center" width="64"><img src="https://go-skill-icons.vercel.app/api/icons?i=express&theme=dark" width="32" height="32" alt="Express"/><br/><sub>Express</sub></td><td align="center" width="64"><img src="https://go-skill-icons.vercel.app/api/icons?i=fastapi&theme=dark" width="32" height="32" alt="FastAPI"/><br/><sub>FastAPI</sub></td><td align="center" width="64"><img src="https://go-skill-icons.vercel.app/api/icons?i=spring&theme=dark" width="32" height="32" alt="Spring Boot"/><br/><sub>Spring Boot</sub></td></tr></table></td></tr>
-<tr><td><b>AI / Data</b></td><td><table><tr><td align="center" width="64"><img src="https://go-skill-icons.vercel.app/api/icons?i=gemini&theme=dark" width="32" height="32" alt="Gemini"/><br/><sub>Gemini</sub></td><td align="center" width="64"><img src="https://go-skill-icons.vercel.app/api/icons?i=chatgpt&theme=dark" width="32" height="32" alt="OpenAI"/><br/><sub>OpenAI</sub></td><td align="center" width="64"><img src="https://raw.githubusercontent.com/kiran-kumars953/kiran-kumars953/main/assets/ocr.svg" width="32" height="32" alt="Tesseract"/><br/><sub>Tesseract</sub></td><td align="center" width="64"><img src="https://go-skill-icons.vercel.app/api/icons?i=pytorch&theme=dark" width="32" height="32" alt="PyTorch"/><br/><sub>PyTorch</sub></td><td align="center" width="64"><img src="https://go-skill-icons.vercel.app/api/icons?i=opencv&theme=dark" width="32" height="32" alt="OpenCV"/><br/><sub>OpenCV</sub></td><td align="center" width="64"><img src="https://go-skill-icons.vercel.app/api/icons?i=sklearn&theme=dark" width="32" height="32" alt="scikit-learn"/><br/><sub>scikit-learn</sub></td><td align="center" width="64"><img src="https://go-skill-icons.vercel.app/api/icons?i=pandas&theme=dark" width="32" height="32" alt="Pandas"/><br/><sub>Pandas</sub></td></tr></table></td></tr>
-<tr><td><b>Databases</b></td><td><table><tr><td align="center" width="64"><img src="https://go-skill-icons.vercel.app/api/icons?i=mysql&theme=dark" width="32" height="32" alt="MySQL"/><br/><sub>MySQL</sub></td><td align="center" width="64"><img src="https://go-skill-icons.vercel.app/api/icons?i=postgres&theme=dark" width="32" height="32" alt="PostgreSQL"/><br/><sub>PostgreSQL</sub></td><td align="center" width="64"><img src="https://go-skill-icons.vercel.app/api/icons?i=mongodb&theme=dark" width="32" height="32" alt="MongoDB"/><br/><sub>MongoDB</sub></td></tr></table></td></tr>
-<tr><td><b>DevOps / Tools</b></td><td><table><tr><td align="center" width="64"><img src="https://go-skill-icons.vercel.app/api/icons?i=docker&theme=dark" width="32" height="32" alt="Docker"/><br/><sub>Docker</sub></td><td align="center" width="64"><img src="https://go-skill-icons.vercel.app/api/icons?i=githubactions&theme=dark" width="32" height="32" alt="GitHub Actions"/><br/><sub>GitHub Actions</sub></td><td align="center" width="64"><img src="https://go-skill-icons.vercel.app/api/icons?i=jenkins&theme=dark" width="32" height="32" alt="Jenkins"/><br/><sub>Jenkins</sub></td><td align="center" width="64"><img src="https://go-skill-icons.vercel.app/api/icons?i=cloudflare&theme=dark" width="32" height="32" alt="Cloudflare"/><br/><sub>Cloudflare</sub></td><td align="center" width="64"><img src="https://go-skill-icons.vercel.app/api/icons?i=aws&theme=dark" width="32" height="32" alt="AWS"/><br/><sub>AWS</sub></td><td align="center" width="64"><img src="https://go-skill-icons.vercel.app/api/icons?i=git&theme=dark" width="32" height="32" alt="Git"/><br/><sub>Git</sub></td><td align="center" width="64"><img src="https://go-skill-icons.vercel.app/api/icons?i=postman&theme=dark" width="32" height="32" alt="Postman"/><br/><sub>Postman</sub></td></tr></table></td></tr>
-</table>
+Every showcase repo ships with **CI on each push**, **automated tests**, a README with architecture diagrams and setup steps, and contributing / security docs. Secrets stay in environment variables, never in code.
+
+---
+
+## 🛠️ Stack
+
+<div align="center">
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS%20AppConfig-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+
+</div>
 
 ---
 
@@ -48,9 +140,9 @@
 <td width="24%" valign="top"><b>Sep 2025 – Jun 2026</b><br/><sub>Bangalore</sub></td>
 <td valign="top">
 
-**Software Engineer – AI** · Aseuro Technologies
+**Junior Software Engineer – AI** · Aseuro Technologies
 
-AWS AppConfig feature flags · Docker + Jenkins CI/CD · Salesforce insurance apps · Agile delivery
+Built **CLAIMops** (OCR + LLM claims platform, 10-rule policy engine) and the base model of an **AI handwritten form extractor** · REST APIs, microservices and ETL pipelines into the data warehouse · Salesforce Flows insurance automation · logging, alerts and client-facing fixes
 
 </td>
 </tr>
@@ -90,6 +182,10 @@ Built **8+ REST endpoints** on Node.js and MySQL, tested with Postman.
 <a href="mailto:kirankumar953863@gmail.com"><img src="./assets/open-to-work.svg" alt="Open to Software Engineer and AI Engineer roles" width="100%"/></a>
 
 <br/>
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-me.nmstudios.ai-4ade80?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=15192e)](https://me.nmstudios.ai)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=15192e)](https://www.linkedin.com/in/kiran-kumar-s953/)
+[![Email](https://img.shields.io/badge/Email-Say%20hello-ea4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=15192e)](mailto:kirankumar953863@gmail.com)
 
 <sub>Bangalore, Karnataka, India · <a href="https://me.nmstudios.ai">me.nmstudios.ai</a></sub>
 

@@ -111,13 +111,13 @@
 
   <!-- Inner content (left column) -->
   <g transform="translate(120,118)" font-family="'Inter', 'Manrope', system-ui, sans-serif">
-    <text font-size="14" font-family="'JetBrains Mono', monospace" fill="#fcd34d" letter-spacing="4">— PORTFOLIO. 2026.</text>
+    <text font-size="14" font-family="'JetBrains Mono', monospace" fill="#fcd34d" letter-spacing="4">— PORTFOLIO</text>
     <text y="58" font-size="62" font-weight="700" fill="#fef3c7" letter-spacing="-2">Kiran Kumar S</text>
     <text y="92" font-size="18" font-weight="400" fill="#e8d5ff" font-style="italic">Software &amp; AI engineer · full-stack, enterprise, ML</text>
 
     <line x1="0" y1="120" x2="60" y2="120" stroke="#fcd34d" stroke-width="2"/>
 
-    <text y="158" font-size="14" fill="#e8d5ff">Previously Software Engineer – AI at Aseuro Technologies.</text>
+    <text y="158" font-size="14" fill="#e8d5ff">Previously Junior Software Engineer – AI at Aseuro Technologies.</text>
     <text y="180" font-size="14" fill="#e8d5ff">Building with Python, React, Node.js and LLM APIs.</text>
     <text y="202" font-size="14" fill="#cbd5e1" opacity="0.75">Open to Software / AI Engineer roles.</text>
   </g>
@@ -127,9 +127,9 @@
     <rect width="320" height="200" rx="20" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.18" stroke-width="0.6"/>
     <text x="20" y="32" font-family="'JetBrains Mono', monospace" font-size="10" fill="#fcd34d" letter-spacing="3">— SELECTED</text>
     <g font-family="'Inter', sans-serif" font-size="13" fill="#fef3c7">
-      <text x="20" y="60">01 · AI news → LinkedIn pipeline</text>
-      <text x="20" y="84">02 · CLAIMops · AI claims platform</text>
-      <text x="20" y="108">03 · Handwritten form extractor</text>
+      <text x="20" y="60">01 · CLAIMops · AI claims platform</text>
+      <text x="20" y="84">02 · AI handwritten form extractor</text>
+      <text x="20" y="108">03 · AI news → LinkedIn pipeline</text>
     </g>
     <line x1="20" y1="124" x2="300" y2="124" stroke="#ffffff" stroke-opacity="0.15"/>
     <text x="20" y="148" font-family="'JetBrains Mono', monospace" font-size="10" fill="#fcd34d" letter-spacing="3">— ELSEWHERE</text>
@@ -141,6 +141,6 @@
 
   <!-- Bottom register -->
   <g transform="translate(120,388)" font-family="'JetBrains Mono', monospace" font-size="10" letter-spacing="3" fill="#f0e9ff" opacity="0.72">
-    <text>BANGALORE · INDIA · 2026</text>
+    <text>BANGALORE · INDIA</text>
   </g>
 </svg>
