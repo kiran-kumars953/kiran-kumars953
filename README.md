@@ -51,7 +51,7 @@
 
 **Junior Software Engineer – AI** · Aseuro Technologies
 
-Built **CLAIMops** (OCR + LLM claims platform, 10-rule policy engine) and the base model of an **AI handwritten form extractor** · On a US insurance client's platform: an Angular grid-state service, feature-flagged notifications in Spring Boot with JUnit and Playwright tests, Docker for 15 Spring Boot services, and an RBAC admin portal prototype
+Training (Sep to Dec 2025): built **CLAIMops** (OCR + LLM claims platform, 10-rule policy engine) and the base model of an **AI handwritten form extractor**, then kept improving both alongside client work · On a US insurance client's platform: an Angular grid-state service, feature-flagged notifications in Spring Boot with JUnit and Playwright tests, Docker for 15 Spring Boot services, a fix to a Python PDF service, and an RBAC admin portal prototype
 
 </td>
 </tr>
