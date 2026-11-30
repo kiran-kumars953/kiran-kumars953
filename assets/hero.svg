@@ -124,18 +124,19 @@
 
   <!-- Right column — card sub-panel inside glass -->
   <g transform="translate(770,108)">
-    <rect width="320" height="200" rx="20" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.18" stroke-width="0.6"/>
+    <rect width="320" height="222" rx="20" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.18" stroke-width="0.6"/>
     <text x="20" y="32" font-family="'JetBrains Mono', monospace" font-size="10" fill="#fcd34d" letter-spacing="3">— SELECTED</text>
     <g font-family="'Inter', sans-serif" font-size="13" fill="#fef3c7">
-      <text x="20" y="60">01 · CLAIMops · AI claims platform</text>
-      <text x="20" y="84">02 · AI handwritten form extractor</text>
-      <text x="20" y="108">03 · AI news → LinkedIn pipeline</text>
+      <text x="20" y="58">01 · CLAIMops · AI claims platform</text>
+      <text x="20" y="80">02 · AI handwritten form extractor</text>
+      <text x="20" y="102">03 · AI news → LinkedIn pipeline</text>
+      <text x="20" y="124">04 · TRUST · deepfake detection, 92%</text>
     </g>
-    <line x1="20" y1="124" x2="300" y2="124" stroke="#ffffff" stroke-opacity="0.15"/>
-    <text x="20" y="148" font-family="'JetBrains Mono', monospace" font-size="10" fill="#fcd34d" letter-spacing="3">— ELSEWHERE</text>
+    <line x1="20" y1="140" x2="300" y2="140" stroke="#ffffff" stroke-opacity="0.15"/>
+    <text x="20" y="164" font-family="'JetBrains Mono', monospace" font-size="10" fill="#fcd34d" letter-spacing="3">— ELSEWHERE</text>
     <g font-family="'JetBrains Mono', monospace" font-size="11" fill="#e8d5ff">
-      <text x="20" y="172">me.nmstudios.ai</text>
-      <text x="20" y="190">@kiran-kumars953 · in/kiran-kumar-s953</text>
+      <text x="20" y="188">me.nmstudios.ai</text>
+      <text x="20" y="206">@kiran-kumars953 · in/kiran-kumar-s953</text>
     </g>
   </g>
 
