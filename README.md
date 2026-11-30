@@ -13,16 +13,6 @@
 
 <br/>
 
-<table align="center">
-<tr>
-<td align="center" width="25%"><b>🎯 Role</b><br/>Software / AI Engineer</td>
-<td align="center" width="25%"><b>📍 Location</b><br/>Bangalore, India</td>
-<td align="center" width="25%"><b>🟢 Status</b><br/>Open to work</td>
-<td align="center" width="25%"><b>🧰 Stack</b><br/>Java · Python · React · Node.js</td>
-</tr>
-</table>
-
-<br/>
 
 <p align="center">
 <i>Software Engineer, AI and Full Stack. Built an OCR + LLM insurance claims platform and a handwritten form extractor at Aseuro. Open to SWE and AI roles.</i>
