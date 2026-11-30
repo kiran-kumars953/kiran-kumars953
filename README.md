@@ -25,7 +25,7 @@
 <br/>
 
 <p align="center">
-<i>Software engineer building AI-powered products: LLM automation pipelines, OCR, and full-stack web apps.</i>
+<i>Software Engineer, AI and Full Stack. Built an OCR + LLM insurance claims platform and a handwritten form extractor at Aseuro. Open to SWE and AI roles.</i>
 </p>
 
 ## 🚀 Featured Projects

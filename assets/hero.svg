@@ -113,7 +113,7 @@
   <g transform="translate(120,118)" font-family="'Inter', 'Manrope', system-ui, sans-serif">
     <text font-size="14" font-family="'JetBrains Mono', monospace" fill="#fcd34d" letter-spacing="4">— PORTFOLIO</text>
     <text y="58" font-size="62" font-weight="700" fill="#fef3c7" letter-spacing="-2">Kiran Kumar S</text>
-    <text y="92" font-size="18" font-weight="400" fill="#e8d5ff" font-style="italic">Software &amp; AI engineer · full-stack, enterprise, ML</text>
+    <text y="92" font-size="18" font-weight="400" fill="#e8d5ff" font-style="italic">Software Engineer · AI and Full Stack</text>
 
     <line x1="0" y1="120" x2="60" y2="120" stroke="#fcd34d" stroke-width="2"/>
 
